@@ -10,3 +10,5 @@ When changes from `main` are needed in `ca-main`, create a merge request from `m
 
 * Merging from `main` to `ca-main`: https://github.com/CivicActions/openacr/pull/8.
 * Merging from an intermediate branch to `ca-main`: https://github.com/CivicActions/openacr/pull/12.
+
+**Note**: If a pull request cannot be created to merge changes from `main` to `ca-main` then the merge can be done locally and pushed up that way.
